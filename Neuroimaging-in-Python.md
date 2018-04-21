@@ -1,0 +1,12 @@
+There is an entire suite of Python libraries for reading, processing, and analyzing MRI data, primarily centered around the nipy ecosystem. A partial list of these libraries:
+- [nibabel](http://nipy.org/nibabel/): File reading/writing of MRI data
+    - Nibabel supports a range of file types, including gzipped nifti (nii.gz), standard nifti (nii), and Analyze (img/hdr).
+    - Support for AfNI files (BRIK/HEAD) is under development.
+- [nipype](http://nipype.readthedocs.io/en/latest/): Pipelines and interfaces for neuroimaging analysis packages
+    - Nipype provides a pure Python means of calling neuroimaging packages like AfNI, FSL, SPM, and Freesurfer. You can even chain interfaces from different packages into pipelines.
+- [nilearn](http://nilearn.github.io): Statistical learning of neuroimaging data
+    - Nilearn is also great at extracting data from ROIs, applying masks, loading public datasets, and generating figures.
+- [nistats](https://nistats.github.io): Statistical analysis of neuroimaging data
+    - Nistats aims to provide the same modeling and analysis capabilities currently provided in other tools, like FSL, SPM, and AfNI, but in pure Python.
+- [NiMARE](https://github.com/neurostuff/NiMARE): Neuroimaging meta-analysis and related analyses
+    - NiMARE is currently under development, but it aims to provide a range of image- and coordinate-based meta-analytic algorithms with a shared syntax.
