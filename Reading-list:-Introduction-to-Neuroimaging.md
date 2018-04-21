@@ -1,1 +1,1 @@
-# Reading list: Introduction to Neuroimaging
+A list of good papers for lab members new to neuroimaging.
