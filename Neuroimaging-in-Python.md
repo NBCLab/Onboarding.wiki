@@ -10,3 +10,6 @@ There is an entire suite of Python libraries for reading, processing, and analyz
     - Nistats aims to provide the same modeling and analysis capabilities currently provided in other tools, like FSL, SPM, and AfNI, but in pure Python.
 - [NiMARE](https://github.com/neurostuff/NiMARE): Neuroimaging meta-analysis and related analyses
     - NiMARE is currently under development, but it aims to provide a range of image- and coordinate-based meta-analytic algorithms with a shared syntax.
+- [dipy](http://dipy.org): Diffusion imaging processing and analysis tools
+- [heudiconv](http://nipy.org/heudiconv/): DICOM-to-Nifti conversion into BIDS format
+- [pybids](https://github.com/INCF/pybids): Tools for interacting with BIDS datasets
