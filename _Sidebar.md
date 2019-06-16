@@ -1,3 +1,3 @@
-- [Home](home)
-- [Lab handbook](lab-handbook)
-- [Reading lists](reading-lists)
+- [[Home]]
+- [[Lab handbook]]
+- [[Reading lists]]
