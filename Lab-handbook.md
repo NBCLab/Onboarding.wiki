@@ -1,4 +1,6 @@
 # NBC Lab handbook
-- [[Handbook: Communication]]
-- [[Handbook: Conferences]]
 - [[Handbook: Open Science]]
+- [[Handbook: Communication]]
+- [[Handbook: Engagement]]
+- [[Handbook: Conferences]]
+- [[Reading lists]]
