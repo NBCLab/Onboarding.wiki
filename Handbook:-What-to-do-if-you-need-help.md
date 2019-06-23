@@ -1,0 +1,1 @@
+Page summary: how to get support from inside or outside the lab; schedule of routine training for new members; things that bear repeating like "always ask questions!"; how to make mistakes productively
