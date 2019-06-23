@@ -1,0 +1,1 @@
+Page summary: how the lab does analyses; expectations concerning how code is written, version controlled, and archived; how to handle data protection and security. this one overlaps with OPEN SCIENCE quite a bit
