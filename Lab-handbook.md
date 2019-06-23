@@ -5,5 +5,6 @@
 - [[Handbook: Engagement]]
 - [[Handbook: Publications]]
 - [[Handbook: Conferences]]
+- [[Handbook: Money]]
 - [[Handbook: Offboarding]]
 - [[Reading lists]]
