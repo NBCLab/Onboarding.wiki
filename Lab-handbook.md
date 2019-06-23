@@ -7,5 +7,6 @@
 - [[Handbook: Conferences]]
 - [[Handbook: Money]]
 - [[Handbook: Offboarding]]
+- [[Handbook: Mentorship and Development]]
 - [[Handbook: What to do if you need help]]
 - [[Reading lists]]
