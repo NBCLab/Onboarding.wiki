@@ -1,0 +1,1 @@
+Page summary: how to choose a project; how to get feedback from others on new ideas; how to initiate collaborations inside/outside the lab; doing a thesis/dissertation; professional development at university level; rec letters
