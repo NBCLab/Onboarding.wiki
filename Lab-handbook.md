@@ -3,6 +3,7 @@
 - [[Handbook: Communication]]
 - [[Handbook: Recurring Events]]
 - [[Handbook: Engagement]]
+- [[Handbook: Data Analysis]]
 - [[Handbook: Publications]]
 - [[Handbook: Conferences]]
 - [[Handbook: Money]]
