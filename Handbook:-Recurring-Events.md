@@ -1,0 +1,1 @@
+Page summary: logistics and structure of lab meetings, departmental seminars, etc; daily and weekly task lists (differing by lab roles)
