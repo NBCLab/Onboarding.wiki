@@ -1,0 +1,1 @@
+Page summary: detailed instructions for doing research; some labs do this for all experiments separately while others have a general set of instructions like "how you should interact with participants"; how to compensate participants
