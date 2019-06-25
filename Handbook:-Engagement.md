@@ -11,4 +11,4 @@ We recommend that every lab member build their own personal website. This doesn'
 ## Recruitment
 
 ## Being a good departmental citizen
-[Departmental seminars](https://github.com/NBCLab/Onboarding/wiki/Handbook:-Recurring-Events#departmental-seminars)
+- [Departmental seminars](https://github.com/NBCLab/Onboarding/wiki/Handbook:-Recurring-Events#departmental-seminars)
