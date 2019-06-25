@@ -3,6 +3,8 @@ Page summary: how the lab deals with authorship, including the differences betwe
 ## Authorship
 
 ## Publishing checklist
+1. Code review
+2. Back up data and analyses
 
 ## Preregistration and registered reports
 
