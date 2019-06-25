@@ -1,0 +1,1 @@
+Page summary: research goals; philosophy of how the lab works; chronological and academic history of the lab; ideas about future projects; why we do what we do
