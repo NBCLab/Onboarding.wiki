@@ -1,0 +1,1 @@
+Page summary: these are usually a long list of things people in the lab need access to: servers, software packages, commonly used web tools, shared credentials, room keys and other physical resources, etc
