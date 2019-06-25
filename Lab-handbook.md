@@ -2,6 +2,7 @@
 - [[Handbook: Open Science]]
 - [[Handbook: Communication]]
 - [[Handbook: Recurring Events]]
+- [[Handbook: Day to Day]]
 - [[Handbook: Engagement]]
 - [[Handbook: Data Analysis]]
 - [[Handbook: Publications]]
