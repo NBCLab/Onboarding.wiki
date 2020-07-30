@@ -1,3 +1,5 @@
+![Banner](https://github.com/NBCLab/Onboarding/blob/master/assets/images/lab-banner.png?raw=true)
+
 # NBC Lab handbook
 - [[Handbook: Mission Statement]]
 - [[Handbook: Roles and Expectations]]
