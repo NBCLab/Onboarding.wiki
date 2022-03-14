@@ -1,3 +1,5 @@
+![Banner](https://github.com/NBCLab/Onboarding/blob/master/assets/images/lab-banner.png?raw=true)
+
 # A lab workflow using GitHub
 
 1. Try to avoid graphical user interfaces (GUIs) when there is a code-based alternative available. Results from GUIs are difficult to reproduce.
