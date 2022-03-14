@@ -22,4 +22,5 @@
 - [[Handbook: Offboarding]]
 - [[Handbook: Mentorship and Development]]
 - [[Handbook: What to do if you need help]]
+- [[Handbook: A General Lab Workflow Using GitHub]]
 - [[Reading lists]]
